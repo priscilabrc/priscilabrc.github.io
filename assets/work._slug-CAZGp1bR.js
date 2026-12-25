@@ -1,0 +1,1 @@
+import{d as e,f as t}from"./index-DylofmZx.js";var n=t(),r=()=>(0,n.jsxs)(`div`,{className:`mx-auto max-w-6xl px-6 py-32`,children:[(0,n.jsx)(`h1`,{className:`text-4xl`,children:`Case study not found`}),(0,n.jsx)(e,{to:`/work`,className:`mt-6 inline-block text-accent`,children:`← Back to work`})]});export{r as notFoundComponent};
